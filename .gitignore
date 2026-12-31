@@ -1,0 +1,51 @@
+﻿# 依赖与构建产物
+node_modules/
+dist/
+out/
+release/
+
+# .NET / 桌面端构建产物 (可重建)
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.apk
+*.asar
+!build/*.png
+!build/*.ico
+!build/*.nsh
+!**/vendor/**/*.dll
+
+# 运行时残留
+/db.json
+/data/
+/recordings/
+/tools/
+*.log
+*.tmp
+
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+
+# 本地部署脚本（含账号/令牌）
+deploy-fly.ps1
+deploy-hf.local.ps1
+
+# 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 调试与补丁脚本（不入库）
+_*
+apply-patch.js
+inspect-docx.js
+patch-office-full.js
+patch_*.js
+fix_*.js
+probe_*.cjs
+verify_*.cjs

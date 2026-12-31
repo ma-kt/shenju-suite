@@ -1,0 +1,178 @@
+{
+    "users":  [
+                  {
+                      "id":  "uad47d103f8d4c8d90f",
+                      "username":  "office_guest",
+                      "nickname":  "本地访客",
+                      "avatar":  "",
+                      "gender":  "male",
+                      "region":  "",
+                      "hometown":  "",
+                      "signatures":  [
+
+                                     ],
+                      "color":  "#8b5cf6",
+                      "salt":  "a1497892322dbc3515cb3584663c95d6",
+                      "hash":  "51d9d4a33df0288d1f526ea155401da30598123bb8d439a53ba1a191b5ba16da48474f1975d3ba46ee42829d7a09926096f60267d9d896238c9398335d5be97f",
+                      "isRoot":  false,
+                      "onboarded":  false,
+                      "friendLevels":  {
+
+                                       },
+                      "visited":  [
+
+                                  ],
+                      "points":  0,
+                      "paySalt":  "",
+                      "payHash":  "",
+                      "paySet":  false,
+                      "createdAt":  1797590659100
+                  }
+              ],
+    "guilds":  [
+
+               ],
+    "messages":  {
+
+                 },
+    "dmConvs":  [
+
+                ],
+    "dms":  {
+
+            },
+    "sessions":  {
+                     "s55561b41ada555028d":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800182659108
+                                             },
+                     "s35a76eb844773c828f":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183154587
+                                             },
+                     "s16d269c885a4c94a1f":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800182692099
+                                             },
+                     "s35f34dc146e237840e":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183366820
+                                             },
+                     "s517bbeb30817ee156c":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183440564
+                                             },
+                     "s3b8e1f2c069b8e1d53":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183480675
+                                             },
+                     "s4dbb369a8c2087b74d":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183507218
+                                             },
+                     "s9942d6c27069507171":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183552198
+                                             },
+                     "s84bfc72d54034705a2":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183586215
+                                             },
+                     "s98a25eb8d02fd2ea10":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183617169
+                                             },
+                     "scf14e7d2d368931791":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183660076
+                                             },
+                     "s9d40a7375ac0188278":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183696298
+                                             },
+                     "s835d516c6ccf353dfd":  {
+                                                 "userId":  "uad47d103f8d4c8d90f",
+                                                 "expires":  1800183734835
+                                             }
+                 },
+    "voice":  {
+
+              },
+    "reads":  {
+
+              },
+    "posts":  {
+
+              },
+    "groupBans":  {
+
+                  },
+    "mutes":  {
+
+              },
+    "auditLogs":  [
+
+                  ],
+    "transactions":  [
+
+                     ],
+    "redpackets":  [
+
+                   ],
+    "behaviorLogs":  [
+
+                     ],
+    "recordings":  [
+
+                   ],
+    "shenjuCounter":  0,
+    "shenjuDate":  "",
+    "config":  {
+
+               },
+    "dev":  {
+                "apps":  [
+
+                         ],
+                "pages":  [
+
+                          ],
+                "modules":  [
+
+                            ],
+                "components":  [
+
+                               ],
+                "backgrounds":  [
+
+                                ],
+                "capabilityApps":  [
+
+                                   ],
+                "quotas":  {
+
+                           },
+                "appCounter":  0
+            },
+    "shortlinks":  [
+
+                   ],
+    "officeDocs":  [
+                       {
+                           "id":  "1f4d1b58ca18ba9b",
+                           "userId":  "uad47d103f8d4c8d90f",
+                           "name":  "未命名文档",
+                           "createdAt":  1797590674182,
+                           "updatedAt":  1797591155674,
+                           "size":  6660
+                       },
+                       {
+                           "id":  "f99fa2235e002a82",
+                           "userId":  "uad47d103f8d4c8d90f",
+                           "name":  "未命名文档",
+                           "createdAt":  1797591160478,
+                           "updatedAt":  1797591194266,
+                           "size":  7560
+                       }
+                   ]
+}
