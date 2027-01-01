@@ -1,0 +1,28 @@
+﻿深聚办公模块裁剪记录
+====================
+基准: ONLYOFFICE DesktopEditors v10.0.0
+裁剪时间: 2026-12-31
+
+已删除目录/文件 (云/AI/插件):
+[AI]
+  desktop-sdk/ChromiumBasedEditors/plugins/ai-agent          14.4 MB 1014 文件
+  desktop-apps/common/loginpage/src/components/ai-panel
+  desktop-apps/common/loginpage/src/routes/aichat
+  desktop-apps/common/loginpage/src/routes/aitools           0.3 MB
+[云]
+  desktop-apps/common/loginpage/providers/nextcloud
+  desktop-apps/common/loginpage/providers/owncloud
+  desktop-apps/common/loginpage/src/routes/clouds
+[插件]
+  desktop-sdk/ChromiumBasedEditors/plugins/encrypt           2.3 MB
+  desktop-sdk/ChromiumBasedEditors/plugins/sendto            0.2 MB
+  desktop-sdk/ChromiumBasedEditors/plugins/manager
+  desktop-sdk/ChromiumBasedEditors/lib/native-plugins
+  core/DesktopEditor/pluginsmanager
+  web-apps/build/plugins
+  desktop-apps/common/loginpage/src/components/plugin-modal
+  desktop-apps/common/loginpage/src/routes/plugin
+  desktop-apps/common/loginpage/src/routes/settings/plugin
+
+共释放约 17.4 MB。
+保留: 核心编辑器 + 文档媒体播放(audio/video/libvlc)。
